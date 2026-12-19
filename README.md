@@ -1,8 +1,8 @@
 # One Line: The Fridge at Midnight
 
-[![make.fun](https://img.shields.io/badge/make.fun-u--gemsen--one--line--the--fridge--at--midnight--e79e7f03-blue)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
-[![rank](https://img.shields.io/badge/rank-miuoas47--gif%2Ffridge--e79e7f03--v3--20261219-green)](https://github.com/miuoas47-gif/fridge-e79e7f03-v3-20261219)
-[![reward](https://img.shields.io/badge/reward-miuoas47--gif%2Ffridge--e79e7f03--v3--20261219-gold)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![make.fun · u-gemsen-one-line-the-fridge-at-midnight-e79e7f03](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![rank](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/miuoas47-gif/fridge-e79e7f03-v3-20261219/rank.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
+[![reward](https://make.fun/badge/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03/miuoas47-gif/fridge-e79e7f03-v3-20261219/reward.svg)](https://make.fun/bounty/u-gemsen-one-line-the-fridge-at-midnight-e79e7f03?utm_source=github&utm_medium=readme&utm_campaign=u-gemsen-one-line-the-fridge-at-midnight-e79e7f03)
 
 A one-sentence entry for the make.fun competition
 `u-gemsen-one-line-the-fridge-at-midnight-e79e7f03`: the funniest single
